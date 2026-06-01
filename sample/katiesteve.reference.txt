@@ -1,0 +1,20 @@
+[Speaker 1]
+Good morning Steve.
+
+[Speaker 2]
+Good morning Katie.
+
+[Speaker 1]
+Have you tried the latest real-time diarization in Microsoft Speech Service which can tell you who said what in real time?
+
+[Speaker 2]
+Not yet. I've been using the batch transcription with diarization functionality, but it produces diarization result until whole audio get processed.
+
+[Speaker 2]
+Is the new feature can diarize in real time?
+
+[Speaker 1]
+Absolutely.
+
+[Speaker 2]
+That's exciting. Let me try it right now.

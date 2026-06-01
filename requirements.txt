@@ -1,0 +1,33 @@
+# Azure STT with Diarization — Python dependencies
+# ─────────────────────────────────────────────────────────────────────────────
+# Install:  pip install -r requirements.txt
+# External: ffmpeg must be on PATH (used by pydub to decode MP3 / M4A / FLAC)
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Azure auth (keyless via az login / Managed Identity / Service Principal)
+azure-identity>=1.17.0
+
+# Speech SDK — used by speech_realtime.py (ConversationTranscriber)
+azure-cognitiveservices-speech>=1.40.0
+
+# Blob upload helper — used by batch scripts when auto-uploading local audio
+azure-storage-blob>=12.20.0
+
+# OpenAI Realtime SDK — used by foundry_gpt_realtime_whisper.py
+openai[realtime]>=1.55.0
+websockets>=13.0
+
+# HTTP for the REST-based scripts (Fast / Batch / Whisper / GPT-4o)
+requests>=2.32.0
+
+# LLM Speech SDK (Foundry multimodal model) — used by speech_llm_batch.py
+azure-ai-transcription>=1.0.0
+
+# Audio conversion (MP3 → 16 kHz mono WAV / PCM16 24 kHz)
+pydub>=0.25.1
+
+# .env loader
+python-dotenv>=1.0.1
+
+# Evaluation metrics (CER / cpCER) — used by evaluate/evaluate.py
+jiwer>=3.0.0
